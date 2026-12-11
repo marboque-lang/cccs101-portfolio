@@ -31,3 +31,15 @@ assets/images/    photo and three artifact diagrams (SVG)
 ## Adding a project
 
 Open projects.html and use "Add a project". Projects are saved in the visitor's own browser (localStorage), so they are not shared. To publish one for everyone, press "Copy HTML" on its card and paste the result into projects.html, inside the "My projects" grid.
+
+## Testing
+
+- HTML: all six pages pass the W3C Nu Html Checker with no errors or warnings. CSS: `css/style.css` passes the W3C CSS Validation Service with no errors.
+- Layout: no sideways scrolling and no broken images at 320, 375, 768 and 1280 px.
+- Keyboard: the first Tab stop is the skip link on every page, and every code block can be scrolled with the keyboard.
+- Accessibility: axe-core reports 0 violations, and Lighthouse Accessibility is 100 on all six pages.
+- Bugs and fixes are listed in `evidence/qa-log.md`.
+
+## Release
+
+The version shown in the demonstration video is the Git tag `v1.0`.
