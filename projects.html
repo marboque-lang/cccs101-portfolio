@@ -50,7 +50,7 @@
 </article><article class="card" id="atm-pseudocode">
 <h3>ATM PIN and withdrawal pseudocode</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W3-4, Worked Case Study 4 (06_atm_pin_withdrawal.txt). Type: pseudocode. Skills: loops, conditions, input rules.</p>
-<figure class="editor"><div class="tab">06_atm_pin_withdrawal.txt</div><pre><code>ALGORITHM ATMCashWithdrawal
+<figure class="editor"><div class="tab">06_atm_pin_withdrawal.txt</div><pre tabindex="0"><code>ALGORITHM ATMCashWithdrawal
 BEGIN
     SET stored_pin &lt;- 1234
     SET account_balance &lt;- 10000.00
@@ -95,7 +95,7 @@ END</code></pre><figcaption>The pseudocode from the course code resources: up to
 </article><article class="card" id="sum-factorial">
 <h3>Sum and factorial with input check</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W3-4, Worked Case Study 3 (05_sum_and_factorial.py). Type: Python code and its output. Skills: validation, while loop.</p>
-<figure class="editor"><div class="tab">05_sum_and_factorial.py</div><pre><code>def compute_sum_and_factorial(n):
+<figure class="editor"><div class="tab">05_sum_and_factorial.py</div><pre tabindex="0"><code>def compute_sum_and_factorial(n):
     if n &lt; 1:
         print("Invalid input! N must be greater than or equal to 1.")
         return None
@@ -126,7 +126,7 @@ For N = 4:
 </article><article class="card" id="lovelace-factorial">
 <h3>Ada Lovelace’s factorial sequence</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 9 (01_lovelace_factorial_sequence.py). Type: Python code and its output. Skills: algorithms, history of computing.</p>
-<figure class="editor"><div class="tab">01_lovelace_factorial_sequence.py</div><pre><code>def calculate_factorial_sequence(n):
+<figure class="editor"><div class="tab">01_lovelace_factorial_sequence.py</div><pre tabindex="0"><code>def calculate_factorial_sequence(n):
     print(f"Beginning computational execution for n = {n}:")
     # 'accumulator' acts as the Store (memory holding the running value)
     accumulator = 1
@@ -152,7 +152,7 @@ Final Output from Mill: 120</code></pre><figcaption>The function from the course
 </article><article class="card" id="binary-search">
 <h3>Binary search over sensor readings</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W14-15, section 9 (attribution_header_example.py). Type: Python code and its output. Skills: binary search, attribution, floating-point numbers.</p>
-<figure class="editor"><div class="tab">attribution_header_example.py</div><pre><code>import math
+<figure class="editor"><div class="tab">attribution_header_example.py</div><pre tabindex="0"><code>import math
 
 
 def binary_search_sensor_data(readings, target, tolerance=1e-9):
@@ -196,7 +196,7 @@ Index of 3.00:      -1</code></pre><figcaption>The function and its output. The 
 <div class="grid"><article class="card" id="base-conversion">
 <h3>Number systems: binary, octal, and hexadecimal</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W5-6, section 6 (01_base_conversion_verifier.py). Type: Python output. Skills: data representation, number systems.</p>
-<figure class="editor"><div class="tab">01_base_conversion_verifier.py output</div><pre><code>Decimal Value: 93
+<figure class="editor"><div class="tab">01_base_conversion_verifier.py output</div><pre tabindex="0"><code>Decimal Value: 93
   Binary (Base 2):       1011101
   Octal (Base 8):        135
   Hexadecimal (Base 16): 5D
@@ -224,7 +224,7 @@ Decimal Value: 709
 </article><article class="card" id="cli-drill">
 <h3>Command line: pipeline and chmod 754</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W5-6, sections 10 and 11 (04_cli_practice_drill.sh). Type: terminal output. Skills: command line, pipes, file permissions.</p>
-<figure class="editor"><div class="tab">terminal</div><pre><code>$ ls -la | grep "python" | sort | wc -l
+<figure class="editor"><div class="tab">terminal</div><pre tabindex="0"><code>$ ls -la | grep "python" | sort | wc -l
 2
 
 $ ls -l script.sh
@@ -239,7 +239,7 @@ script.sh is running</code></pre><figcaption>Steps 8 and 9 of the drill. The own
 </article><article class="card" id="truth-table">
 <h3>Boolean logic: AND, OR, and NOT</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 10 (02_boolean_logic_truth_table.py). Type: Python output. Skills: Boolean logic, logic gates.</p>
-<figure class="editor"><div class="tab">02_boolean_logic_truth_table.py output</div><pre><code>Input A  | Input B  | A AND B  | A OR B   | NOT A
+<figure class="editor"><div class="tab">02_boolean_logic_truth_table.py output</div><pre tabindex="0"><code>Input A  | Input B  | A AND B  | A OR B   | NOT A
 ------------------------------------------------
 False    | False    | False    | False    | True
 False    | True     | False    | True     | True
@@ -254,7 +254,7 @@ True     | True     | True     | True     | False</code></pre><figcaption>The tr
 <div class="grid"><article class="card" id="dns-lookup">
 <h3>DNS lookup from Python</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 5 (01_dns_lookup.py). Type: Python code and sample output. Skills: DNS, IP addresses, client-server web.</p>
-<figure class="editor"><div class="tab">01_dns_lookup.py</div><pre><code>import socket
+<figure class="editor"><div class="tab">01_dns_lookup.py</div><pre tabindex="0"><code>import socket
 
 def resolve_domain(domain_name: str):
     print(f"Querying DNS for domain: '{domain_name}'...")
@@ -280,7 +280,7 @@ Querying DNS for domain: 'wikipedia.org'...
 </article><article class="card" id="sha256-avalanche">
 <h3>SHA-256 and the avalanche effect</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 9 (02_sha256_avalanche_effect.py). Type: Python code and its output. Skills: hashing, cryptography basics.</p>
-<figure class="editor"><div class="tab">02_sha256_avalanche_effect.py</div><pre><code>import hashlib
+<figure class="editor"><div class="tab">02_sha256_avalanche_effect.py</div><pre tabindex="0"><code>import hashlib
 
 def demonstrate_avalanche_effect():
     input_a = "Hello CSPC"
@@ -329,7 +329,7 @@ Avalanche Metric: 56 out of 64 characters changed (~87.5%)</code></pre><figcapti
 <div class="grid"><article class="card" id="contrast-check">
 <h3>Checking this site’s colors with the contrast ratio</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 16 (03_wcag_contrast_ratio.py). Type: accessibility check. Skills: WCAG contrast, relative luminance.</p>
-<figure class="editor"><div class="tab">contrast results</div><pre><code>Body text on page        #ececec on #1a1a1a  14.73:1  AA PASS
+<figure class="editor"><div class="tab">contrast results</div><pre tabindex="0"><code>Body text on page        #ececec on #1a1a1a  14.73:1  AA PASS
 Gray text on a card      #b3b3b3 on #2b2b2b   6.75:1  AA PASS
 Link on page             #8ab4ff on #1a1a1a   8.33:1  AA PASS
 Button text on yellow    #1a1a1a on #fcd116  11.83:1  AA PASS
@@ -339,7 +339,7 @@ Body text, light theme   #1f1e1d on #faf9f5  15.80:1  AA PASS</code></pre><figca
 </article><article class="card" id="semantic-structure">
 <h3>Semantic HTML5 structure of every page</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 5 (semantic HTML5 architecture). Type: HTML outline. Skills: semantic elements, landmarks, accessibility.</p>
-<figure class="editor"><div class="tab">about.html (outline)</div><pre><code>&lt;body&gt;
+<figure class="editor"><div class="tab">about.html (outline)</div><pre tabindex="0"><code>&lt;body&gt;
   &lt;a class="skip-link" href="#main-content"&gt;Skip to main content&lt;/a&gt;
   &lt;header class="site-header"&gt;
     &lt;nav aria-label="Main"&gt; six links, the current page marked &lt;/nav&gt;
@@ -357,7 +357,7 @@ Body text, light theme   #1f1e1d on #faf9f5  15.80:1  AA PASS</code></pre><figca
 </article><article class="card" id="flex-layout">
 <h3>Flexbox layouts that stack on phones</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 10 (Flexbox and multi-page navigation), applied in css/style.css. Type: CSS code. Skills: Flexbox, responsive design, media queries.</p>
-<figure class="editor"><div class="tab">css/style.css (excerpt)</div><pre><code>/* About and Contact layouts (my own styles): Flexbox, stacked on phones */
+<figure class="editor"><div class="tab">css/style.css (excerpt)</div><pre tabindex="0"><code>/* About and Contact layouts (my own styles): Flexbox, stacked on phones */
 .about-intro{display:flex;gap:1.5rem;align-items:flex-start}
 .about-intro &gt; section{flex:1 1 0;min-width:0}
 .portrait{flex:0 0 16rem}
@@ -377,7 +377,7 @@ Body text, light theme   #1f1e1d on #faf9f5  15.80:1  AA PASS</code></pre><figca
 </article><article class="card" id="git-workflow">
 <h3>Git workflow: status, add, commit, and log</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 2 (git_workflow_practice.sh). Type: terminal output. Skills: Git, version control, conventional commits.</p>
-<figure class="editor"><div class="tab">terminal</div><pre><code>$ git status
+<figure class="editor"><div class="tab">terminal</div><pre tabindex="0"><code>$ git status
 On branch master
 No commits yet
 Untracked files: .gitignore  about.html  contact.html  css/  index.html  projects.html
@@ -397,7 +397,7 @@ $ git branch
 </article><article class="card" id="git-release">
 <h3>Git release: lowercase file names and a v1.0 tag</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W16-18, section 9 (git_release_practice.sh). Type: terminal output. Skills: git mv, annotated tags, GitHub Pages.</p>
-<figure class="editor"><div class="tab">terminal</div><pre><code>$ git mv assets/images/Profile-Photo.webp assets/images/profile-photo.webp
+<figure class="editor"><div class="tab">terminal</div><pre tabindex="0"><code>$ git mv assets/images/Profile-Photo.webp assets/images/profile-photo.webp
 $ git commit -m "fix: rename profile photo to lowercase for GitHub Pages"
 
 $ git tag -a v1.0 -m "Final e-portfolio for presentation and defense"
