@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mark Boque's first-year computer science e-portfolio: projects, applied computing, and reflections.">
+<meta name="color-scheme" content="dark">
+<title>Projects | Mark Boque E-Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+<script src="js/store.js" defer></script>
+<script src="js/sidebar.js" defer></script>
+<script src="js/projects.js" defer></script>
+<script src="js/search.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="brand-row">
+<button class="icon-btn" id="sidebar-toggle" type="button" aria-expanded="true" aria-controls="sidebar-body" aria-label="Collapse sidebar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
+<a class="brand" href="index.html">Mark Boque</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Light theme</button>
+</div>
+<div class="sidebar-body" id="sidebar-body">
+<a class="row primary" href="contact.html#contact-form"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Say hello</span></a>
+<div class="groups">
+<div role="group" aria-label="Pinned work"><p class="group-label">Pinned</p><ul id="pinned-list"><li class="empty-row">Nothing pinned yet</li></ul></div>
+<div role="group" aria-label="Recent work"><p class="group-label">Recents</p><ul id="recent-list"><li><a class="row" href="projects.html#max-flowchart"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M7 10v4h7"/></svg><span>Largest of three: flowchart</span></a></li><li><a class="row" href="projects.html#twos-complement"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 11l8-4M8 13l8 4"/></svg><span>Two’s complement diagram</span></a></li></ul></div>
+</div>
+<div class="bottom">
+<nav aria-label="Main"><ul><li><a class="row" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg><span>Home</span></a></li><li><a class="row" href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>About</span></a></li><li><a class="row active" href="projects.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zM3 12l9 4 9-4M3 17l9 4 9-4"/></svg><span>Projects</span></a></li><li><a class="row" href="domains.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Domains</span></a></li><li><a class="row" href="reflections.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg><span>Reflections</span></a></li><li><a class="row" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></li></ul></nav>
+<a class="row search-row" href="index.html#search" data-search-link><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Search</span></a>
+<p class="profile"><img class="avatar" src="assets/images/mark-boque-avatar.jpg" alt="Photo of Mark Boque" width="28" height="28">Mark Nhel Jade Boque</p>
+</div>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<h1>Projects</h1>
+<p class="lead">Each artifact shows a piece of my CCCS 101 work, what I did with it, and one specific thing I learned. The code in the artifacts comes from the course code resources, and each card names its lesson and file.</p>
+<nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#computational-thinking">Computational thinking</a></li><li><a href="#systems-cli">Systems and CLI</a></li><li><a href="#networking-security">Networking and security</a></li><li><a href="#web-development">Web development</a></li><li><a href="#engineering-notes">Engineering notes</a></li><li><a href="#project-list-section">My projects</a></li><li><a href="#add-project">Add a project</a></li><li><a href="#references">References</a></li></ul></nav>
+<p class="actions"><a class="button" href="#add-project">Add a project</a></p>
+<section id="computational-thinking" aria-labelledby="ct-h">
+<h2 id="ct-h">Computational thinking</h2>
+<div class="grid"><article class="card" id="max-flowchart">
+<h3>Largest of three numbers: flowchart</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W3-4, Worked Case Study 2 (04_maximum_of_three.txt). Type: flowchart. Skills: nested decisions, flowcharting.</p>
+<figure><img src="assets/images/maximum-of-three-flowchart.svg" alt="Flowchart for finding the largest of three numbers: start, input A, B and C. If A is at least B, then if A is at least C the maximum is A, otherwise C. If A is less than B, then if B is at least C the maximum is B, otherwise C. Then display the maximum value and end." width="900" height="600"><figcaption>Figure 1. The flowchart of the nested IF pseudocode in 04_maximum_of_three.txt.</figcaption></figure>
+<p><strong>What I did:</strong> I turned the nested IF pseudocode of Case Study 2 into a flowchart and checked it against the Python version, which prints 89 for the numbers 42, 89 and 17.</p>
+<p><strong>What I learned:</strong> two comparisons are enough to find the largest of three numbers, and using “at least” (&gt;=) means a tie still gives the right answer.</p>
+</article><article class="card" id="atm-pseudocode">
+<h3>ATM PIN and withdrawal pseudocode</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W3-4, Worked Case Study 4 (06_atm_pin_withdrawal.txt). Type: pseudocode. Skills: loops, conditions, input rules.</p>
+<figure class="editor"><div class="tab">06_atm_pin_withdrawal.txt</div><pre><code>ALGORITHM ATMCashWithdrawal
+BEGIN
+    SET stored_pin &lt;- 1234
+    SET account_balance &lt;- 10000.00
+    SET attempts &lt;- 0
+    SET pin_authenticated &lt;- FALSE
+
+    WHILE attempts &lt; 3 AND pin_authenticated == FALSE DO
+        PROMPT "Enter 4-digit PIN: "
+        INPUT entered_pin
+        SET attempts &lt;- attempts + 1
+
+        IF entered_pin == stored_pin THEN
+            SET pin_authenticated &lt;- TRUE
+        ELSE
+            DISPLAY "Incorrect PIN. Attempts remaining: ", (3 - attempts)
+        ENDIF
+    ENDWHILE
+
+    IF pin_authenticated == FALSE THEN
+        DISPLAY "Security Alert: Card Blocked. Please contact customer support."
+    ELSE
+        DISPLAY "Authentication Successful! Current Balance: PHP ", account_balance
+        PROMPT "Enter withdrawal amount: "
+        INPUT withdraw_amt
+
+        IF withdraw_amt &lt;= 0 THEN
+            DISPLAY "Transaction Cancelled: Invalid amount."
+        ELSE IF (withdraw_amt MOD 100) != 0 THEN
+            DISPLAY "Transaction Cancelled: Amount must be a multiple of 100."
+        ELSE IF withdraw_amt &gt; account_balance THEN
+            DISPLAY "Transaction Cancelled: Insufficient funds."
+        ELSE
+            SET account_balance &lt;- account_balance - withdraw_amt
+            DISPLAY "Please collect your cash: PHP ", withdraw_amt
+            DISPLAY "Remaining Account Balance: PHP ", account_balance
+        ENDIF
+    ENDIF
+    DISPLAY "Thank you for banking with CSPC TrustBank!"
+END</code></pre><figcaption>The pseudocode from the course code resources: up to three PIN attempts, then a withdrawal with three rules.</figcaption></figure>
+<p><strong>What I did:</strong> I followed the pseudocode with a wrong PIN first and then the right one, the same test the Python version uses (PINs 9999 and 1234, then a withdrawal of 2,500 pesos).</p>
+<p><strong>What I learned:</strong> the loop stops for two reasons (three attempts used, or the PIN is correct), and the withdrawal rules must be checked in order: the amount is above zero, it is a multiple of 100, and it is within the balance.</p>
+</article><article class="card" id="sum-factorial">
+<h3>Sum and factorial with input check</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W3-4, Worked Case Study 3 (05_sum_and_factorial.py). Type: Python code and its output. Skills: validation, while loop.</p>
+<figure class="editor"><div class="tab">05_sum_and_factorial.py</div><pre><code>def compute_sum_and_factorial(n):
+    if n &lt; 1:
+        print("Invalid input! N must be greater than or equal to 1.")
+        return None
+
+    sum_total = 0
+    factorial_total = 1
+    counter = 1
+
+    while counter &lt;= n:
+        sum_total += counter
+        factorial_total *= counter
+        counter += 1
+
+    print(f"For N = {n}:")
+    print(f"  Sum of series (1 to {n}) = {sum_total}")
+    print(f"  Factorial ({n}!)           = {factorial_total}")
+    return sum_total, factorial_total
+
+compute_sum_and_factorial(4)
+
+# Run and output
+compute_sum_and_factorial(4)
+For N = 4:
+  Sum of series (1 to 4) = 10
+  Factorial (4!)           = 24</code></pre><figcaption>The function from the course code resources, and what it prints for N = 4.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the Python version for N = 4 and compared it with the pseudocode; it printed a sum of 10 and a factorial of 24.</p>
+<p><strong>What I learned:</strong> one while loop can build the sum and the factorial together, but the check for N below 1 must come before the loop, because the loop would not run and the answers would be wrong.</p>
+</article><article class="card" id="lovelace-factorial">
+<h3>Ada Lovelace’s factorial sequence</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 9 (01_lovelace_factorial_sequence.py). Type: Python code and its output. Skills: algorithms, history of computing.</p>
+<figure class="editor"><div class="tab">01_lovelace_factorial_sequence.py</div><pre><code>def calculate_factorial_sequence(n):
+    print(f"Beginning computational execution for n = {n}:")
+    # 'accumulator' acts as the Store (memory holding the running value)
+    accumulator = 1
+    for step in range(1, n + 1):
+        # Arithmetic multiplication acts as the Mill (ALU calculating results)
+        accumulator *= step
+        print(f"  Step {step}: Current Value in Store = {accumulator}")
+    return accumulator
+
+result = calculate_factorial_sequence(5)
+print(f"Final Output from Mill: {result}")
+
+# Output
+Beginning computational execution for n = 5:
+  Step 1: Current Value in Store = 1
+  Step 2: Current Value in Store = 2
+  Step 3: Current Value in Store = 6
+  Step 4: Current Value in Store = 24
+  Step 5: Current Value in Store = 120
+Final Output from Mill: 120</code></pre><figcaption>The function from the course code resources, and its output for n = 5.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the script and watched the stored value grow at each step: 1, 2, 6, 24, and 120.</p>
+<p><strong>What I learned:</strong> a variable can play the part of Ada Lovelace’s Store and the multiplication the part of the Mill, so a short loop shows how an algorithm repeats one step to reach a result.</p>
+</article><article class="card" id="binary-search">
+<h3>Binary search over sensor readings</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W14-15, section 9 (attribution_header_example.py). Type: Python code and its output. Skills: binary search, attribution, floating-point numbers.</p>
+<figure class="editor"><div class="tab">attribution_header_example.py</div><pre><code>import math
+
+
+def binary_search_sensor_data(readings, target, tolerance=1e-9):
+    """Return the index of target in the sorted list readings, or -1 if it is absent.
+
+    Sensor readings are floats, so equality uses math.isclose: two values that
+    print the same can still differ in their last binary digits.
+    """
+    low = 0
+    high = len(readings) - 1
+    while low &lt;= high:
+        mid = (low + high) // 2
+        if math.isclose(readings[mid], target, abs_tol=tolerance):
+            return mid
+        if readings[mid] &lt; target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+
+
+# River level readings in meters, already sorted from lowest to highest
+river_levels = [0.1, 0.2, 0.3, 1.25, 1.62, 2.05, 2.74]
+
+print("0.1 + 0.2 == 0.3 ?", 0.1 + 0.2 == 0.3)
+print("Index of 0.1 + 0.2:", binary_search_sensor_data(river_levels, 0.1 + 0.2))
+print("Index of 2.05:     ", binary_search_sensor_data(river_levels, 2.05))
+print("Index of 3.00:     ", binary_search_sensor_data(river_levels, 3.00))
+
+# Output
+0.1 + 0.2 == 0.3 ? False
+Index of 0.1 + 0.2: 2
+Index of 2.05:      5
+Index of 3.00:      -1</code></pre><figcaption>The function and its output. The file starts with an attribution notice that names the author and source of the algorithm.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the script and read the attribution notice at the top of the file, which says where the algorithm came from and what the student changed.</p>
+<p><strong>What I learned:</strong> 0.1 + 0.2 is not equal to 0.3 in floating-point numbers (the first line prints False), so the search compares with math.isclose and still finds index 2, and adapted code must always say where it came from.</p>
+</article></div>
+</section>
+<section id="systems-cli" aria-labelledby="sc-h">
+<h2 id="sc-h">Systems and the command line</h2>
+<div class="grid"><article class="card" id="base-conversion">
+<h3>Number systems: binary, octal, and hexadecimal</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W5-6, section 6 (01_base_conversion_verifier.py). Type: Python output. Skills: data representation, number systems.</p>
+<figure class="editor"><div class="tab">01_base_conversion_verifier.py output</div><pre><code>Decimal Value: 93
+  Binary (Base 2):       1011101
+  Octal (Base 8):        135
+  Hexadecimal (Base 16): 5D
+  Verification Check:    93 == 93 [PASSED]
+
+Decimal Value: 709
+  Binary (Base 2):       1011000101
+  Octal (Base 8):        1305
+  Hexadecimal (Base 16): 2C5
+  Verification Check:    709 == 709 [PASSED]</code></pre><figcaption>The output of the script for 93 and 709.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the script for 93 and 709 and read the verification line, which rebuilds the decimal number from the binary digits.</p>
+<p><strong>What I learned:</strong> 93 is 1011101 in binary, 135 in octal, and 5D in hexadecimal, and adding each bit times its power of 2 (64 + 16 + 8 + 4 + 1) gives 93 again, so the conversion is correct.</p>
+</article><article class="card" id="twos-complement">
+<h3>Two’s complement: how a computer stores -18</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W5-6, section 7 (02_twos_complement.py). Type: data representation diagram. Skills: binary arithmetic, signed numbers.</p>
+<figure><img src="assets/images/twos-complement-diagram.svg" alt="Diagram of two's complement with eight bit boxes: 18 is 00010010; flipping every bit gives 11101101; adding 1 gives 11101110, which is minus 18 (0xEE). Adding 25 (00011001) and minus 18 (11101110) gives 00000111, which is 7." width="800" height="520"><figcaption>Figure 2. From 18 to -18 in 8 bits, and the check that 25 + (-18) = 7.</figcaption></figure>
+<p><strong>What I did:</strong> I looked at the 8-bit patterns that 02_twos_complement.py prints for 18, -18, 25, and 7, and drew the steps from 18 to -18.</p>
+<p><strong>What I learned:</strong> to get -18 from 18 I flip every bit and add 1 (00010010 becomes 11101110), and 25 + (-18) works with ordinary binary addition and gives 00000111, which is 7.</p>
+</article><article class="card" id="utf8-bytes">
+<h3>Characters as bytes: Unicode and UTF-8</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W5-6, section 8 (03_unicode_utf8_inspector.py). Type: data representation diagram. Skills: character encoding, bytes.</p>
+<figure><img src="assets/images/utf8-bytes-diagram.svg" alt="Diagram of three characters and their UTF-8 bytes: the letter C, code point U+0043, is one byte, 43; the digit 1, U+0031, is one byte, 31; and the rocket emoji, U+1F680, is four bytes, F0 9F 9A 80." width="800" height="450"><figcaption>Figure 3. One byte for ASCII characters and four bytes for the rocket emoji.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the inspector on the text “CS 101: Mabuhay!” followed by a rocket emoji, and read the code point and the bytes of each character.</p>
+<p><strong>What I learned:</strong> an ASCII letter such as C takes 1 byte (43), but the rocket emoji takes 4 bytes (F0 9F 9A 80), so the number of characters in a text is not the same as its size in bytes.</p>
+</article><article class="card" id="cli-drill">
+<h3>Command line: pipeline and chmod 754</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W5-6, sections 10 and 11 (04_cli_practice_drill.sh). Type: terminal output. Skills: command line, pipes, file permissions.</p>
+<figure class="editor"><div class="tab">terminal</div><pre><code>$ ls -la | grep "python" | sort | wc -l
+2
+
+$ ls -l script.sh
+-rw-r--r-- 1 user user 48 script.sh
+$ chmod 754 script.sh
+$ ls -l script.sh
+-rwxr-xr-- 1 user user 48 script.sh
+$ ./script.sh
+script.sh is running</code></pre><figcaption>Steps 8 and 9 of the drill. The owner name and the date are removed.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the drill script inside its sandbox folder and followed each step, including the pipeline that counts the python files and the chmod 754 change on script.sh.</p>
+<p><strong>What I learned:</strong> chmod 754 changed the permissions from rw-r--r-- to rwxr-xr--: the owner can read, write, and run, the group can read and run, and others can only read, and only after that change could I start the script with ./script.sh.</p>
+</article><article class="card" id="truth-table">
+<h3>Boolean logic: AND, OR, and NOT</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 10 (02_boolean_logic_truth_table.py). Type: Python output. Skills: Boolean logic, logic gates.</p>
+<figure class="editor"><div class="tab">02_boolean_logic_truth_table.py output</div><pre><code>Input A  | Input B  | A AND B  | A OR B   | NOT A
+------------------------------------------------
+False    | False    | False    | False    | True
+False    | True     | False    | True     | True
+True     | False    | False    | True     | False
+True     | True     | True     | True     | False</code></pre><figcaption>The truth table printed by the script.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the script, which prints the results of AND, OR, and NOT for every pair of inputs.</p>
+<p><strong>What I learned:</strong> AND is true only when both inputs are true, OR is false only when both are false, and NOT turns one input around, so all three can be read from just four rows.</p>
+</article></div>
+</section>
+<section id="networking-security" aria-labelledby="ns-h">
+<h2 id="ns-h">Networking and security</h2>
+<div class="grid"><article class="card" id="dns-lookup">
+<h3>DNS lookup from Python</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 5 (01_dns_lookup.py). Type: Python code and sample output. Skills: DNS, IP addresses, client-server web.</p>
+<figure class="editor"><div class="tab">01_dns_lookup.py</div><pre><code>import socket
+
+def resolve_domain(domain_name: str):
+    print(f"Querying DNS for domain: '{domain_name}'...")
+    try:
+        ip_addr = socket.gethostbyname(domain_name)
+        print(f"  [SUCCESS] Resolved IP Address: {ip_addr}")
+        return ip_addr
+    except socket.gaierror as err:
+        print(f"  [ERROR] DNS Query Failed: {err}")
+        return None
+
+# Test with institutional and global domain names
+resolve_domain("google.com")
+resolve_domain("wikipedia.org")
+
+# Sample output shown in the lesson file
+Querying DNS for domain: 'google.com'...
+  [SUCCESS] Resolved IP Address: 64.233.188.139
+Querying DNS for domain: 'wikipedia.org'...
+  [SUCCESS] Resolved IP Address: 103.102.166.224</code></pre><figcaption>The function from the course code resources and the sample output printed in the lesson file. The addresses differ on every network.</figcaption></figure>
+<p><strong>What I did:</strong> I read the script, which asks the operating system’s DNS resolver for the IPv4 address of a domain name, the first step a browser takes before it opens a web page.</p>
+<p><strong>What I learned:</strong> a name such as google.com must be turned into an IP address before any page can load, and with no Internet connection each lookup prints an [ERROR] line instead of an address.</p>
+</article><article class="card" id="sha256-avalanche">
+<h3>SHA-256 and the avalanche effect</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 9 (02_sha256_avalanche_effect.py). Type: Python code and its output. Skills: hashing, cryptography basics.</p>
+<figure class="editor"><div class="tab">02_sha256_avalanche_effect.py</div><pre><code>import hashlib
+
+def demonstrate_avalanche_effect():
+    input_a = "Hello CSPC"
+    input_b = "Hello CSPC!"  # Exactly ONE punctuation mark added
+
+    digest_a = hashlib.sha256(input_a.encode('utf-8')).hexdigest()
+    digest_b = hashlib.sha256(input_b.encode('utf-8')).hexdigest()
+
+    print(f"Original Text 1: '{input_a}'")
+    print(f"  SHA-256 Digest: {digest_a}")
+    print(f"\nOriginal Text 2: '{input_b}'")
+    print(f"  SHA-256 Digest: {digest_b}")
+
+    # Count differing characters
+    diff_count = sum(1 for c1, c2 in zip(digest_a, digest_b) if c1 != c2)
+    print(f"\nAvalanche Metric: {diff_count} out of {len(digest_a)} characters changed (~{diff_count / len(digest_a) * 100:.1f}%)")
+
+demonstrate_avalanche_effect()
+
+# Output
+Original Text 1: 'Hello CSPC'
+  SHA-256 Digest: 1a8828a1321e87d63460fcd38dc6edaa33edf3a3df905996b599e40b4bed4ce3
+
+Original Text 2: 'Hello CSPC!'
+  SHA-256 Digest: ab4820352b6fa282aa2b5cc1b6352066b4af215370c45f601d99f33f95abf763
+
+Avalanche Metric: 56 out of 64 characters changed (~87.5%)</code></pre><figcaption>The function from the course code resources and its output.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the script on “Hello CSPC” and “Hello CSPC!” and read how many characters of the two SHA-256 digests are different.</p>
+<p><strong>What I learned:</strong> adding one exclamation mark changed 56 of the 64 hexadecimal characters (about 87.5%), so a very small change in the input gives a completely different hash, which is the avalanche effect.</p>
+</article><article class="card" id="phishing-red-flags">
+<h3>Five red flags in a phishing email</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 8 (03_phishing_email_red_flags.txt). Type: security checklist. Skills: social engineering, phishing defense.</p>
+<figure><ol>
+<li><strong>Fake domain:</strong> the sender’s address is at cspc-verification-portal.com, which is not the school’s real domain.</li>
+<li><strong>Panic and urgency:</strong> the subject says the account will be DELETED.</li>
+<li><strong>Generic greeting:</strong> “Dear Student” instead of my name.</li>
+<li><strong>Threat of loss:</strong> I must verify within 12 hours or my grades will be canceled.</li>
+<li><strong>IP link and no HTTPS:</strong> the link is a raw IP address that starts with http://.</li>
+</ol><figcaption>My checklist from the sample email in the lesson file. The addresses in that email are fake on purpose.</figcaption></figure>
+<p><strong>What I did:</strong> I read the sample phishing email in the lesson file and wrote the five red flags in my own words.</p>
+<p><strong>What I learned:</strong> a message that mixes a fake sender, panic, a generic greeting, a threat, and a raw IP link is built to make me click before I think, so I should check the sender and the link and never type my password into a page I reached from an email.</p>
+</article></div>
+</section>
+<section id="web-development" aria-labelledby="wd-h">
+<h2 id="wd-h">Web development</h2>
+<div class="grid"><article class="card" id="contrast-check">
+<h3>Checking this site’s colors with the contrast ratio</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W1-2, section 16 (03_wcag_contrast_ratio.py). Type: accessibility check. Skills: WCAG contrast, relative luminance.</p>
+<figure class="editor"><div class="tab">contrast results</div><pre><code>Body text on page        #ececec on #1a1a1a  14.73:1  AA PASS
+Gray text on a card      #b3b3b3 on #2b2b2b   6.75:1  AA PASS
+Link on page             #8ab4ff on #1a1a1a   8.33:1  AA PASS
+Button text on yellow    #1a1a1a on #fcd116  11.83:1  AA PASS
+Body text, light theme   #1f1e1d on #faf9f5  15.80:1  AA PASS</code></pre><figcaption>The lesson’s calculate_contrast_ratio formula applied to the main color pairs of this website.</figcaption></figure>
+<p><strong>What I did:</strong> I used the formula from the WCAG contrast script on the main color pairs of this website, in both the dark and the light theme.</p>
+<p><strong>What I learned:</strong> normal text needs at least 4.5:1, and the lowest ratio among these pairs is 6.75:1 (gray text on a card), which passes, so I could keep the softer gray for secondary text.</p>
+</article><article class="card" id="semantic-structure">
+<h3>Semantic HTML5 structure of every page</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 5 (semantic HTML5 architecture). Type: HTML outline. Skills: semantic elements, landmarks, accessibility.</p>
+<figure class="editor"><div class="tab">about.html (outline)</div><pre><code>&lt;body&gt;
+  &lt;a class="skip-link" href="#main-content"&gt;Skip to main content&lt;/a&gt;
+  &lt;header class="site-header"&gt;
+    &lt;nav aria-label="Main"&gt; six links, the current page marked &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main id="main-content"&gt;
+    &lt;h1&gt;About me&lt;/h1&gt;
+    &lt;section aria-labelledby="profile"&gt; &lt;h2&gt; ... &lt;dl&gt; facts &lt;/dl&gt; &lt;/section&gt;
+    &lt;aside aria-labelledby="quick-facts"&gt; &lt;h2&gt;Quick facts&lt;/h2&gt; ... &lt;/aside&gt;
+    &lt;section aria-labelledby="skills"&gt; &lt;h2&gt;Skills&lt;/h2&gt; &lt;ul&gt; ... &lt;/ul&gt; &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class="site-footer"&gt; ... &lt;/footer&gt;
+&lt;/body&gt;</code></pre><figcaption>The outline of the structure that every page of this site follows.</figcaption></figure>
+<p><strong>What I did:</strong> I compared the lesson’s semantic blueprint with my own pages and gave every page the same skip link, header, navigation, main area, and footer.</p>
+<p><strong>What I learned:</strong> using header, nav, main, section, aside, and footer instead of plain div elements lets a screen reader jump between the parts of a page, and only the current page link carries aria-current.</p>
+</article><article class="card" id="flex-layout">
+<h3>Flexbox layouts that stack on phones</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 10 (Flexbox and multi-page navigation), applied in css/style.css. Type: CSS code. Skills: Flexbox, responsive design, media queries.</p>
+<figure class="editor"><div class="tab">css/style.css (excerpt)</div><pre><code>/* About and Contact layouts (my own styles): Flexbox, stacked on phones */
+.about-intro{display:flex;gap:1.5rem;align-items:flex-start}
+.about-intro &gt; section{flex:1 1 0;min-width:0}
+.portrait{flex:0 0 16rem}
+.contact-layout{display:flex;gap:1.5rem;align-items:flex-start}
+.contact-layout &gt; section{flex:2 1 0;min-width:0}
+.contact-layout &gt; aside{flex:1 1 0;min-width:0;margin:0}
+@media (max-width:43.99rem){
+  .about-intro,.contact-layout{flex-direction:column}
+  .portrait{flex:none}
+  .contact-layout &gt; aside{width:100%}
+  h1{font-size:1.9rem}
+  .greeting{font-size:2.1rem}
+  .route-board{font-size:1.15rem}
+}</code></pre><figcaption>The rules that put the photo beside the text on the About page and the form beside the links on the Contact page, and stack them on phones.</figcaption></figure>
+<p><strong>What I did:</strong> I used Flexbox for the About and Contact layouts, with one phone media query that switches both to a single column.</p>
+<p><strong>What I learned:</strong> flex: 1 1 0 with min-width: 0 lets the text column shrink without pushing the page wider, and flex-direction: column inside the media query is all that is needed to stack the layouts on a phone.</p>
+</article><article class="card" id="git-workflow">
+<h3>Git workflow: status, add, commit, and log</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W11-13, section 2 (git_workflow_practice.sh). Type: terminal output. Skills: Git, version control, conventional commits.</p>
+<figure class="editor"><div class="tab">terminal</div><pre><code>$ git status
+On branch master
+No commits yet
+Untracked files: .gitignore  about.html  contact.html  css/  index.html  projects.html
+
+$ git add .
+$ git commit -m "feat: construct semantic HTML5 document boilerplate and navigation"
+[master (root-commit) 7ad088a] ... 6 files changed
+
+$ git log --oneline
+7ad088a feat: construct semantic HTML5 document boilerplate and navigation
+
+$ git branch -M main
+$ git branch
+* main</code></pre><figcaption>The output of the practice script in its sandbox folder. The author name is removed.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the practice script in its sandbox folder and read what each Git command printed: untracked files, the staged files, the first commit, the log, and the branch.</p>
+<p><strong>What I learned:</strong> git status shows files as untracked until git add stages them, nothing is saved until git commit, and a message that starts with feat: tells the reader what kind of change it was.</p>
+</article><article class="card" id="git-release">
+<h3>Git release: lowercase file names and a v1.0 tag</h3>
+<p class="artifact-meta">Source: CCCS 101 lesson W16-18, section 9 (git_release_practice.sh). Type: terminal output. Skills: git mv, annotated tags, GitHub Pages.</p>
+<figure class="editor"><div class="tab">terminal</div><pre><code>$ git mv assets/images/Profile-Photo.webp assets/images/profile-photo.webp
+$ git commit -m "fix: rename profile photo to lowercase for GitHub Pages"
+
+$ git tag -a v1.0 -m "Final e-portfolio for presentation and defense"
+
+$ git log --oneline
+6b38133 (HEAD -&gt; main, tag: v1.0) docs: update README with page list and live site link
+dd71bd1 fix: rename profile photo to lowercase for GitHub Pages
+5818368 feat: add profile photo to about page
+b310acb feat: add domains page and six-link navigation</code></pre><figcaption>Part of the output of the release practice script in its sandbox folder.</figcaption></figure>
+<p><strong>What I did:</strong> I ran the release practice script, which renames a file to lowercase with git mv, commits it, and marks the final version with an annotated tag.</p>
+<p><strong>What I learned:</strong> GitHub Pages is case-sensitive, so Profile-Photo.webp can break a link that asks for profile-photo.webp, and an annotated tag such as v1.0 marks the exact version that gets graded.</p>
+</article></div>
+</section>
+<section id="engineering-notes" aria-labelledby="en-h">
+<h2 id="en-h">Engineering notes: how this portfolio is built</h2>
+<div class="grid four">
+<article class="panel"><h3>Stack</h3><p>Plain HTML5, one CSS file with design tokens, and small JavaScript modules. No frameworks and no tracking.</p></article>
+<article class="panel"><h3>Accessibility</h3><p>A skip link, visible focus, labelled forms, text contrast above 4.5:1, and no sideways scrolling down to 320 px.</p></article>
+<article class="panel"><h3>Data and privacy</h3><p>Projects I add are kept in the visitor’s own browser. The site holds no phone number, address, or ID numbers.</p></article>
+<article class="panel"><h3>Workflow</h3><p>Each page is its own Git commit, and every bug found in testing is logged with its fix.</p></article>
+</div>
+</section>
+<section id="project-list-section" aria-labelledby="pl-h">
+<h2 id="pl-h">My projects</h2>
+<p>Pin a project to show it in the sidebar and on the home page. Unpin it to remove it from there.</p>
+<p class="note"><strong>Good to know:</strong> projects you add here are saved only in this browser, on this device. Other visitors and other devices will not see them. To show a project to everyone, use “Copy HTML” on its card and paste it into <code>projects.html</code>.</p>
+<div class="grid" id="project-list">
+<p class="empty-projects">No projects yet. Use “Add a project” below to add one.</p>
+</div>
+</section>
+<section id="add-project" aria-labelledby="ap-h">
+<h2 id="ap-h">Add a project</h2>
+<p class="note"><strong>Saved in this browser only.</strong> The projects you add are stored on this device and are not shared with other visitors. Use “Copy HTML” on a project card to make it permanent for everyone.</p>
+<form id="project-form" class="project-form" novalidate>
+<div id="project-errors" class="form-errors" role="alert" tabindex="-1" hidden></div>
+<p class="field"><label for="p-title">Project title (required)</label><input id="p-title" type="text" maxlength="80" aria-required="true" autocomplete="off"></p>
+<p class="field"><label for="p-category">Category (required)</label><select id="p-category" aria-required="true"><option value="">Choose a category</option><option>Computational thinking</option><option>Systems and the command line</option><option>Networking and security</option><option>Other</option></select></p>
+<p class="field"><label for="p-summary">Short description (required)</label><textarea id="p-summary" rows="3" maxlength="300" aria-required="true" aria-describedby="p-summary-hint"></textarea><span class="hint" id="p-summary-hint">What the project is, in one or two sentences. Up to 300 characters.</span></p>
+<p class="field"><label for="p-tools">Tools and languages</label><input id="p-tools" type="text" maxlength="120" aria-describedby="p-tools-hint" autocomplete="off"><span class="hint" id="p-tools-hint">For example: Python, CSV, Git.</span></p>
+<p class="field"><label for="p-role">My role</label><input id="p-role" type="text" maxlength="120" autocomplete="off"></p>
+<p class="field"><label for="p-date">When I made it</label><input id="p-date" type="text" maxlength="20" aria-describedby="p-date-hint" autocomplete="off"><span class="hint" id="p-date-hint">For example: December 2026.</span></p>
+<p class="field"><label for="p-link">Link to the project</label><input id="p-link" type="url" maxlength="300" aria-describedby="p-link-hint" autocomplete="off"><span class="hint" id="p-link-hint">Optional. Must start with https:// or http://.</span></p>
+<p class="field"><label for="p-did">What I did (required)</label><textarea id="p-did" rows="4" maxlength="600" aria-required="true"></textarea></p>
+<p class="field"><label for="p-learned">What I learned (required)</label><textarea id="p-learned" rows="4" maxlength="600" aria-required="true"></textarea></p>
+<p class="check"><input id="p-pin" type="checkbox" checked><label for="p-pin">Pin to the sidebar and the home page</label></p>
+<p><button class="button" type="submit">Add project</button></p>
+<p id="project-status" class="form-status" role="status"></p>
+<textarea id="copy-fallback" class="copy-fallback" readonly hidden rows="8" aria-label="HTML to copy"></textarea>
+</form>
+</section>
+<aside id="references" aria-labelledby="ref-h">
+<h2 id="ref-h">References</h2>
+<p>Where the artifacts come from and where I checked their ideas. All links open in a new tab.</p>
+<ol class="sources">
+<li><cite>CCCS 101: Introduction to Computing, course code resources</cite>. HabiCode Classroom, lessons W1-2, W3-4, W5-6, W7-8, W11-13, W14-15, and W16-18. <span class="used">Used for: the code, pseudocode, and expected outputs in the artifacts above. Each card names its file and lesson.</span></li>
+<li><cite>hashlib: Secure hashes and message digests</cite>. Python Software Foundation, Python 3 documentation. <a href="https://docs.python.org/3/library/hashlib.html" target="_blank" rel="noopener noreferrer">docs.python.org/3/library/hashlib.html</a><span class="used">Used for: how Python computes the SHA-256 digests.</span></li>
+<li><cite>socket: Low-level networking interface</cite>. Python Software Foundation, Python 3 documentation. <a href="https://docs.python.org/3/library/socket.html" target="_blank" rel="noopener noreferrer">docs.python.org/3/library/socket.html</a><span class="used">Used for: the gethostbyname function behind the DNS lookup script.</span></li>
+<li><cite>Built-in Functions: bin(), oct(), hex(), ord()</cite>. Python Software Foundation, Python 3 documentation. <a href="https://docs.python.org/3/library/functions.html" target="_blank" rel="noopener noreferrer">docs.python.org/3/library/functions.html</a><span class="used">Used for: how Python turns a number into binary, octal, and hexadecimal.</span></li>
+<li><cite>UTF-8, a transformation format of ISO 10646 (RFC 3629)</cite>. Internet Engineering Task Force, 2003. <a href="https://www.rfc-editor.org/rfc/rfc3629" target="_blank" rel="noopener noreferrer">rfc-editor.org/rfc/rfc3629</a><span class="used">Used for: why a character can take from 1 to 4 bytes in UTF-8.</span></li>
+<li><cite>Understanding Success Criterion 1.4.3: Contrast (Minimum)</cite>. W3C Web Accessibility Initiative. <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" target="_blank" rel="noopener noreferrer">w3.org/WAI/WCAG22/Understanding/contrast-minimum.html</a><span class="used">Used for: the 4.5:1 contrast rule behind the contrast check.</span></li>
+<li><cite>Pro Git</cite>, 2nd edition. Scott Chacon and Ben Straub. <a href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener noreferrer">git-scm.com/book/en/v2</a><span class="used">Used for: saving work with commits, and reading the status and the log.</span></li>
+<li><cite>DNS</cite> (Glossary). MDN Web Docs, Mozilla. <a href="https://developer.mozilla.org/en-US/docs/Glossary/DNS" target="_blank" rel="noopener noreferrer">developer.mozilla.org/en-US/docs/Glossary/DNS</a><span class="used">Used for: what the DNS lookup does in my network diagram.</span></li>
+<li><cite>HTTPS</cite> (Glossary). MDN Web Docs, Mozilla. <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTTPS" target="_blank" rel="noopener noreferrer">developer.mozilla.org/en-US/docs/Glossary/HTTPS</a><span class="used">Used for: why the request in my network diagram is secure.</span></li>
+<li><cite>What is GitHub Pages?</cite> GitHub Docs. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener noreferrer">docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages</a><span class="used">Used for: how this site is hosted.</span></li>
+<li><cite>Web Content Accessibility Guidelines (WCAG) 2.2</cite>. World Wide Web Consortium (W3C), 2023. <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">w3.org/TR/WCAG22</a><span class="used">Used for: contrast, keyboard use, and touch target checks on this site.</span></li>
+</ol>
+</aside>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 Mark Nhel Jade Boque. CCCS 101 final project. <a href="#main-content">Back to top</a></p>
+</footer>
+</body>
+</html>
