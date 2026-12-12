@@ -112,7 +112,7 @@ kbd{font:.8rem var(--font-mono);border:1px solid var(--line);border-radius:.4rem
 .button.ghost:hover{border-color:var(--primary);filter:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
-.grid.artifacts{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+.grid.artifacts,.grid.feature{grid-template-columns:minmax(0,1fr);gap:1.5rem}
 .card,.panel,.project-card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
 .card h3 a{color:var(--text);text-decoration-color:var(--primary);text-decoration-thickness:2px}
 .card > :last-child{margin-bottom:0}
@@ -300,3 +300,10 @@ html.viewer-open{overflow:hidden}
 }
 
 @media print{:root{--bg:#fff;--panel:#fff;--surface:#fff;--surface-2:#eee;--line:#999;--text:#000;--muted:#333;--link:#003a99;--code-bg:#fff}body{display:block;background:#fff}.site-header,.site-footer,.skip-link,.search,.card-actions,.project-form{display:none}main{max-width:none;padding:0}.card,.reflection{break-inside:avoid}}
+
+/* Systems CLI feature card (ParaPo) and section intro */
+.feature-card{border-top:4px solid var(--accent-red)}
+.feature-card figure img{width:100%;max-width:36rem;height:auto}
+.feature-card .card-actions{margin-top:1rem}
+.feature-card code{overflow-wrap:anywhere}
+.section-intro{color:var(--muted);max-width:60ch}

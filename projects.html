@@ -27,7 +27,7 @@
 <a class="row primary" href="contact.html#contact-form"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Say hello</span></a>
 <div class="groups">
 <div role="group" aria-label="Pinned work"><p class="group-label">Pinned</p><ul id="pinned-list"><li class="empty-row">Nothing pinned yet</li></ul></div>
-<div role="group" aria-label="Recent work"><p class="group-label">Recents</p><ul id="recent-list"><li><a class="row" href="projects.html#max-flowchart"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M7 10v4h7"/></svg><span>Largest of three: flowchart</span></a></li><li><a class="row" href="projects.html#twos-complement"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 11l8-4M8 13l8 4"/></svg><span>Two’s complement diagram</span></a></li></ul></div>
+<div role="group" aria-label="Recent work"><p class="group-label">Recents</p><ul id="recent-list"><li><a class="row" href="projects.html#parapo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg><span>ParaPo fare log (Systems CLI)</span></a></li><li><a class="row" href="projects.html#max-flowchart"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M7 10v4h7"/></svg><span>Largest of three: flowchart</span></a></li><li><a class="row" href="projects.html#twos-complement"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 11l8-4M8 13l8 4"/></svg><span>Two’s complement diagram</span></a></li></ul></div>
 </div>
 <div class="bottom">
 <nav aria-label="Main"><ul><li><a class="row" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg><span>Home</span></a></li><li><a class="row" href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>About</span></a></li><li><a class="row active" href="projects.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zM3 12l9 4 9-4M3 17l9 4 9-4"/></svg><span>Projects</span></a></li><li><a class="row" href="domains.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Domains</span></a></li><li><a class="row" href="reflections.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg><span>Reflections</span></a></li><li><a class="row" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></li></ul></nav>
@@ -38,9 +38,22 @@
 </header>
 <main id="main-content" tabindex="-1">
 <h1>Projects</h1>
-<p class="lead">Each artifact shows a piece of my CCCS 101 work, what I did with it, and one specific thing I learned. The code in the artifacts comes from the course code resources, and each card names its lesson and file.</p>
-<nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#computational-thinking">Computational thinking</a></li><li><a href="#systems-cli">Systems and CLI</a></li><li><a href="#networking-security">Networking and security</a></li><li><a href="#web-development">Web development</a></li><li><a href="#engineering-notes">Engineering notes</a></li><li><a href="#project-list-section">My projects</a></li><li><a href="#add-project">Add a project</a></li><li><a href="#references">References</a></li></ul></nav>
+<p class="lead">My final project, ParaPo, comes first. After it, each artifact shows a piece of my CCCS 101 work, what I did with it, and one specific thing I learned. The code in the artifacts comes from the course code resources, and each card names its lesson and file.</p>
+<nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#systems-cli-project">Systems CLI</a></li><li><a href="#computational-thinking">Computational thinking</a></li><li><a href="#systems-cli">Systems and the command line</a></li><li><a href="#cybersecurity-networking">Cybersecurity and Networking</a></li><li><a href="#web-development">Web development</a></li><li><a href="#engineering-notes">Engineering notes</a></li><li><a href="#project-list-section">My projects</a></li><li><a href="#add-project">Add a project</a></li><li><a href="#references">References</a></li></ul></nav>
 <p class="actions"><a class="button" href="#add-project">Add a project</a></p>
+<section id="systems-cli-project" aria-labelledby="scp-h">
+<h2 id="scp-h">Systems CLI</h2>
+<div class="grid feature"><article class="card feature-card" id="parapo">
+<h3>ParaPo: Talaan ng Pamasahe ng Jeep</h3>
+<figure><img src="assets/images/parapo-banner.png" alt="The ParaPo title in pixel letters colored blue, white and red, between two yellow stars, above the words Talaan ng Pamasahe." width="583" height="150"><figcaption>Figure 1. The title that ParaPo draws in the terminal.</figcaption></figure>
+<p class="artifact-meta">Systems CLI | CCCS 102 final project | Python console application | Skills: file handling, input validation, functions, regular expressions, testing</p>
+<p><strong>What it does:</strong> A console application that works like boarding a jeepney on the Bato&ndash;Nabua&ndash;Iriga route in Camarines Sur. It asks the passenger the questions a driver would ask, works out the fare and the Php 5 discount for a student, a person with a disability, or a senior, takes the payment, gives the change and a receipt, and saves every passenger to a CSV file. It can also search, edit and delete records, show who is riding now, and print a daily report. Every screen is in Filipino.</p>
+<p><strong>What I learned:</strong> How to save files safely: the program writes to a temporary file and then swaps it in, and it backs up a damaged file instead of losing it. I also learned to check every answer with functions and regular expressions before the program accepts it, to split one big program into five modules (main, rules, validators, file_io and display), and to test a terminal program with scripted answers. Its 32 screen tests all pass. When a test failed, I learned to check by hand which one was wrong, the test or the program.</p>
+<p><strong>Words you will see:</strong> <em>sakayan</em> is where a passenger gets on, <em>babaan</em> is where he gets off, <em>pwesto</em> is the seat, <em>matanda</em> is a senior, and <em>Tsuper</em> is the driver.</p>
+<p><strong>How to run it:</strong> unzip the file, open a terminal in the folder, and type <code>python main.py</code>. It needs Python 3.12 or newer and a terminal at least 125 columns wide. It uses only Python&rsquo;s standard library, and every name in its sample data is fictional.</p>
+<p class="card-actions"><a class="button" href="downloads/parapo-fare-log.zip" download>&darr; Download program (ZIP, 131 KB)</a></p>
+</article></div>
+</section>
 <section id="computational-thinking" aria-labelledby="ct-h">
 <h2 id="ct-h">Computational thinking</h2>
 <div class="grid artifacts"><article class="card" id="max-flowchart">
@@ -251,8 +264,9 @@ True     | True     | True     | True     | False</code></pre><figcaption>The tr
 <p><strong>What I learned:</strong> AND is true only when both inputs are true, OR is false only when both are false, and NOT turns one input around, so all three can be read from just four rows.</p>
 </article></div>
 </section>
-<section id="networking-security" aria-labelledby="ns-h">
-<h2 id="ns-h">Networking and security</h2>
+<section id="cybersecurity-networking" aria-labelledby="cn-h">
+<h2 id="cn-h">Cybersecurity and Networking</h2>
+<p class="section-intro">How a computer finds another computer (DNS), how data is protected with a hash (SHA-256), and how to spot a fake email (phishing).</p>
 <div class="grid artifacts"><article class="card" id="dns-lookup">
 <h3>DNS lookup from Python</h3>
 <p class="artifact-meta">Source: CCCS 101 lesson W7-8, section 5 (01_dns_lookup.py). Type: Python code and sample output. Skills: DNS, IP addresses, client-server web.</p>
@@ -436,7 +450,7 @@ b310acb feat: add domains page and six-link navigation</code></pre><figcaption>P
 <form id="project-form" class="project-form" novalidate>
 <div id="project-errors" class="form-errors" role="alert" tabindex="-1" hidden></div>
 <p class="field"><label for="p-title">Project title (required)</label><input id="p-title" type="text" maxlength="80" aria-required="true" autocomplete="off"></p>
-<p class="field"><label for="p-category">Category (required)</label><select id="p-category" aria-required="true"><option value="">Choose a category</option><option>Computational thinking</option><option>Systems and the command line</option><option>Networking and security</option><option>Other</option></select></p>
+<p class="field"><label for="p-category">Category (required)</label><select id="p-category" aria-required="true"><option value="">Choose a category</option><option>Computational thinking</option><option>Systems and the command line</option><option>Cybersecurity and Networking</option><option>Other</option></select></p>
 <p class="field"><label for="p-summary">Short description (required)</label><textarea id="p-summary" rows="3" maxlength="300" aria-required="true" aria-describedby="p-summary-hint"></textarea><span class="hint" id="p-summary-hint">What the project is, in one or two sentences. Up to 300 characters.</span></p>
 <p class="field"><label for="p-tools">Tools and languages</label><input id="p-tools" type="text" maxlength="120" aria-describedby="p-tools-hint" autocomplete="off"><span class="hint" id="p-tools-hint">For example: Python, CSV, Git.</span></p>
 <p class="field"><label for="p-role">My role</label><input id="p-role" type="text" maxlength="120" autocomplete="off"></p>
