@@ -4,7 +4,7 @@
 
   var KEY_PROJECTS = 'portfolio.projects.v1';
   var KEY_PINS = 'portfolio.pins.v1';
-  var CATEGORIES = ['Computational thinking', 'Systems and the command line', 'Networking and security', 'Other'];
+  var CATEGORIES = ['Computational thinking', 'Systems and the command line', 'Cybersecurity and Networking', 'Other'];
   var memory = {};
 
   /* Projects written in the HTML would go here. This portfolio starts with none: every project is added with the form. */

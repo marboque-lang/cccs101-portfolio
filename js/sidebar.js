@@ -10,7 +10,8 @@
     clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
     flow: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M7 10v4h7"/>',
     net: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 11l8-4M8 13l8 4"/>',
-    file: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/>'
+    file: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/>',
+    term: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/>'
   };
   var SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -51,6 +52,7 @@
   }
 
   var STATIC_RECENTS = [
+    { href: 'projects.html#parapo', label: 'ParaPo fare log (Systems CLI)', icon: 'term' },
     { href: 'projects.html#max-flowchart', label: 'Largest of three: flowchart', icon: 'flow' },
     { href: 'projects.html#twos-complement', label: 'Two’s complement diagram', icon: 'net' }
   ];
