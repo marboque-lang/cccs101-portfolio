@@ -11,7 +11,7 @@ My e-portfolio as a first-year BS Computer Science student at Camarines Sur Poly
 
 - index.html: Home page with my goals, search box, and featured learning areas
 - about.html: Profile, program details, and skills
-- projects.html: 18 artifacts with context and lessons learned. Each one opens full size in its own window
+- projects.html: my final project ParaPo (Systems CLI, with a ZIP to download), then 18 artifacts with context and lessons learned in four sections: Computational thinking, Systems and the command line, Cybersecurity and Networking, and Web development. Each one opens full size in its own window
 - domains.html: Computing in two fields, one emerging technology, and a local technology need with a weekly fare example
 - reflections.html: Ethics, digital citizenship, and growth reflections
 - contact.html: Accessible contact form and links
@@ -26,7 +26,8 @@ js/projects.js    project cards, add form, pin, delete, copy HTML
 js/viewer.js      full-size window for a whole project, one picture, or one code block
 js/search.js      search box (searches only this site)
 js/theme.js       light and dark theme (saved in the browser)
-assets/images/    photo, favicon and three artifact diagrams (SVG)
+assets/images/    photo, favicon, the ParaPo banner (PNG) and three artifact diagrams (SVG)
+downloads/        parapo-fare-log.zip, the ParaPo program that the Systems CLI card offers to download
 ```
 
 ## Viewing a project in full
@@ -39,6 +40,10 @@ On the Projects page, every artifact has three ways to open it on its own:
 
 Press Esc, the Close button, or click outside the window to close it. The window uses the built-in `dialog` element, so the keyboard stays inside it while it is open. Without JavaScript the projects are still shown in full on the page.
 
+## ParaPo download
+
+The Systems CLI card at the top of the Projects page offers `downloads/parapo-fare-log.zip`. It holds the whole ParaPo program (Python files, sample data, tests and documents). To run it: unzip the file, open a terminal in the `fp_boque_parapo_fare_log` folder, and type `python main.py`. It needs Python 3.12 or newer and a terminal at least 125 columns wide, and it uses only the Python standard library. All the names in its sample data are fictional.
+
 ## Adding a project
 
 Open projects.html and use "Add a project". Projects are saved in the visitor's own browser (localStorage), so they are not shared. To publish one for everyone, press "Copy HTML" on its card and paste the result into projects.html, inside the "My projects" grid.
@@ -47,10 +52,12 @@ Open projects.html and use "Add a project". Projects are saved in the visitor's 
 
 - Layout: no sideways scrolling and no broken images at 320, 375, 768 and 1280 px, in Chromium.
 - Keyboard: the first Tab stop is the skip link on every page, every code block can be scrolled, and the project window keeps focus inside it.
-- Scripted checks: a structure script (doctype, lang, one h1, heading order, unique ids, alt text, labels, links) and a Playwright run of 326 checks, including the project window.
+- Scripted checks: a structure script (doctype, lang, one h1, heading order, unique ids, alt text, labels, links) and a Playwright run of 326 checks, including the project window. After ParaPo was added, a second Playwright run checked all six pages at four widths, axe-core (0 violations, dark and light theme), 105 internal links and anchors, the ZIP download, search, and the new section name.
 - Contrast: every text and background pair in both themes is at least 4.5 to 1.
-- The W3C validator results, the Lighthouse result and the bugs and fixes are in the `evidence` folder, in `qa-log.md`.
+- Validators and Lighthouse: the W3C Nu Html Checker reports no errors or warnings on all six pages and no CSS errors, and Lighthouse gives 100 for Performance, Accessibility, Best Practices and SEO on every page.
+- Second browser and real phone: PASS on all six pages.
+- The results, the screenshots, and the bugs and fixes are in the `evidence` folder, in `qa-log.md`.
 
 ## Release
 
-The version shown in the demonstration video is the latest Git tag, `v1.1`. Tag `v1.0` is the first release.
+This version of the portfolio, with ParaPo, the project viewer, the new section name and the updated reflections, is marked with the Git tag `v1.0`.
