@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mark Boque's first-year computer science e-portfolio: projects, applied computing, and reflections.">
+<meta name="description" content="Mark Boque's e-portfolio: a first-year computer science student who wants to be a web developer and work in cybersecurity.">
 <meta name="color-scheme" content="dark">
 <title>Domains | Mark Boque E-Portfolio</title>
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -36,7 +36,7 @@
 </header>
 <main id="main-content" tabindex="-1">
 <h1>Computing in the real world</h1>
-<p class="in-short"><strong>In short:</strong> Computing helps public transport and education, new technology brings both benefits and risks, and a simple fare log could help commuters near me. Numbers in brackets, like [1], point to the Sources list at the end of this page.</p>
+<p class="in-short"><strong>In short:</strong> Computing helps public transport and education, new technology brings both benefits and risks, and a simple fare log could help students and other jeepney commuters near me see what they spend each week. Numbers in brackets, like [1], point to the Sources list at the end of this page.</p>
 <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#applied-fields">Applied fields</a></li><li><a href="#emerging-tech">Emerging technology</a></li><li><a href="#local-needs">A local need</a></li><li><a href="#sources">Sources</a></li></ul></nav>
 <section id="applied-fields" aria-labelledby="af-h">
 <h2 id="af-h">Applied fields</h2>
@@ -63,8 +63,21 @@
 <h2 id="ln-h">A local technology need</h2>
 <h3>The need</h3>
 <p>Many jeepney commuters pay fares in cash and keep no record, so it is hard to see how much of a weekly allowance goes to transport.</p>
+<h3>A weekly example</h3>
+<p>Take two jeepney rides a day, five days a week, at the minimum fare for the first 4 km, which was reported as ₱14 for a regular passenger and ₱11.25 for a student <a class="cite" href="#src-6" aria-label="Source 6">[6]</a>. The student fare is 20% lower <a class="cite" href="#src-1" aria-label="Source 1">[1]</a>. Longer rides cost ₱2 more for each extra kilometer <a class="cite" href="#src-7" aria-label="Source 7">[7]</a>, so the log would save the amount actually paid and not a guess.</p>
+<div class="table-wrap" role="region" aria-labelledby="tbl-cap-2" tabindex="0">
+<table>
+<caption id="tbl-cap-2">Example: weekly cost of 10 jeepney rides at the minimum fare</caption>
+<thead><tr><th scope="col">Passenger</th><th scope="col">Fare per ride</th><th scope="col">Cost for 10 rides</th></tr></thead>
+<tbody>
+<tr><th scope="row">Regular</th><td>₱14.00</td><td>₱140.00</td></tr>
+<tr><th scope="row">Student (20% discount)</th><td>₱11.25</td><td>₱112.50</td></tr>
+<tr><th scope="row">Difference</th><td>₱2.75</td><td>₱27.50</td></tr>
+</tbody>
+</table>
+</div>
 <h3>Who is affected</h3>
-<p>Students and daily commuters in general.</p>
+<p>I would build it first for students at my school who ride a jeepney every day on a weekly allowance. The program does not depend on the school, so any jeepney commuter could use it too.</p>
 <h3>A computing solution</h3>
 <p>A simple fare log program that saves each trip to a file and shows totals. I could write it with what I am learning in CCCS 101: input, variables, IF decisions, and loops.</p>
 <h3>A risk to manage</h3>
@@ -79,6 +92,8 @@
 <li id="src-3"><cite>Recommendation ITU-T Y.4000/Y.2060: Overview of the Internet of things</cite>. International Telecommunication Union, approved 15 June 2012. <a href="https://www.itu.int/rec/T-REC-Y.4000/en" target="_blank" rel="noopener noreferrer">itu.int/rec/T-REC-Y.4000/en</a><span class="used">Used for: the definition of the Internet of Things.</span></li>
 <li id="src-4"><cite>Republic Act No. 10173: Data Privacy Act of 2012</cite>. National Privacy Commission, Philippines, approved 15 August 2012. <a href="https://www.privacy.gov.ph/data-privacy-act/" target="_blank" rel="noopener noreferrer">privacy.gov.ph/data-privacy-act</a><span class="used">Used for: the law that protects personal data in the Philippines.</span></li>
 <li id="src-5"><cite>ACM Code of Ethics and Professional Conduct</cite>. Association for Computing Machinery, 2018. <a href="https://www.acm.org/code-of-ethics" target="_blank" rel="noopener noreferrer">acm.org/code-of-ethics</a><span class="used">Used for: the duty of computing professionals to respect privacy and avoid harm.</span></li>
+<li id="src-6"><cite>LTFRB: drivers may collect fare hike without physical matrix</cite>. Daily Tribune, 27 September 2026. <a href="https://tribune.net.ph/2026/09/27/ltfrb-drivers-may-collect-fare-hike-without-physical-matrix" target="_blank" rel="noopener noreferrer">tribune.net.ph/2026/09/27/ltfrb-drivers-may-collect-fare-hike-without-physical-matrix</a><span class="used">Used for: the minimum fare of ₱14 for the first 4 km and the ₱11.25 student fare in the weekly example.</span></li>
+<li id="src-7"><cite>LTFRB sets new PUV rates effective Sept. 28</cite>. Philippine News Agency, published on SunStar, 29 September 2026. <a href="https://www.sunstar.com.ph/manila/ltfrb-sets-new-puv-rates-effective-sept-28" target="_blank" rel="noopener noreferrer">sunstar.com.ph/manila/ltfrb-sets-new-puv-rates-effective-sept-28</a><span class="used">Used for: the ₱2 charge for each extra kilometer after the first 4 km.</span></li>
 </ol>
 </aside>
 </main>
