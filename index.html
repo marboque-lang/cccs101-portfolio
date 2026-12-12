@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mark Boque's first-year computer science e-portfolio: projects, applied computing, and reflections.">
+<meta name="description" content="Mark Boque's e-portfolio: a first-year computer science student who wants to be a web developer and work in cybersecurity.">
 <meta name="color-scheme" content="dark">
 <title>Home | Mark Boque E-Portfolio</title>
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -35,11 +35,28 @@
 </div>
 </header>
 <main id="main-content" tabindex="-1">
-<p class="status-pill">BSCS 1A | Camarines Sur Polytechnic Colleges</p>
 <section class="hero" aria-labelledby="page-title">
-<h1 class="greeting" id="page-title"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6M12 16v6M2 12h6M16 12h6M5 5l4 4M15 15l4 4M19 5l-4 4M9 15l-4 4"/></svg><span>IT’S NHEL</span></h1>
-<p class="role">First-year BS Computer Science student</p>
-<p class="lead">Welcome to my e-portfolio. I study Computer Science at Camarines Sur Polytechnic Colleges. This site shows that I can build a working, accessible website, think through problems with algorithms, number systems, and the command line, and reflect honestly on how I am growing as a computing student.</p>
+<div class="hero-copy">
+<p class="status-pill">BSCS 1A | Camarines Sur Polytechnic Colleges</p>
+<h1 class="greeting" id="page-title">IT’S NHEL</h1>
+<p class="role">Aspiring web developer and cybersecurity professional</p>
+<p class="lead">I am a first-year BS Computer Science student. This e-portfolio shows that I can build a working, accessible website, solve problems with algorithms, number systems, and the command line, and reflect honestly on how I am growing.</p>
+<ul class="chips" aria-label="My focus areas"><li>Web development</li><li>Cybersecurity</li><li>Python</li><li>Git and GitHub</li></ul>
+<p class="actions"><a class="button" href="projects.html">View my projects</a><a class="button ghost" href="contact.html#contact-form">Say hello</a></p>
+</div>
+<figure class="terminal">
+<figcaption>nhel@portfolio: ~</figcaption>
+<pre tabindex="0"><code><span class="prompt">$</span> cat profile.json
+{
+  <span class="k">"name"</span>: <span class="s">"Nhel"</span>,
+  <span class="k">"school"</span>: <span class="s">"Camarines Sur Polytechnic Colleges"</span>,
+  <span class="k">"program"</span>: <span class="s">"BS Computer Science"</span>,
+  <span class="k">"section"</span>: <span class="s">"BSCS 1A"</span>,
+  <span class="k">"goals"</span>: [<span class="s">"Web Developer"</span>, <span class="s">"Cybersecurity"</span>],
+  <span class="k">"stack"</span>: [<span class="s">"python"</span>, <span class="s">"git"</span>, <span class="s">"html"</span>, <span class="s">"css"</span>]
+}</code></pre>
+</figure>
+</section>
 <div class="search" id="search" role="search">
 <label class="visually-hidden" for="site-search">Search my portfolio</label>
 <div class="search-box">
@@ -50,7 +67,6 @@
 <p class="visually-hidden" id="search-status" role="status"></p>
 </div>
 <p class="quick"><a href="projects.html">Projects</a><a href="about.html">About me</a><a href="about.html#skills">Skills</a></p>
-</section>
 <section aria-labelledby="glance">
 <h2 id="glance">At a glance</h2>
 <dl class="stats">
@@ -60,22 +76,17 @@
 <div><dt>pages checked down to 320 px</dt><dd>6</dd></div>
 </dl>
 </section>
-<figure class="terminal">
-<figcaption>nhel@portfolio: ~</figcaption>
-<pre tabindex="0"><code><span class="prompt">$</span> cat profile.json
-{
-  "name": "Nhel",
-  "school": "Camarines Sur Polytechnic Colleges",
-  "program": "BS Computer Science",
-  "section": "BSCS 1A",
-  "course": "CCCS 101 Introduction to Computing",
-  "stack": ["python", "git", "html", "css"]
-}</code></pre>
-</figure>
+<section aria-labelledby="paths-h">
+<h2 id="paths-h">Where I am headed</h2>
+<div class="grid two">
+<article class="card" id="path-web"><h3>Web developer</h3><p>I build with semantic HTML5, responsive CSS with Flexbox, plain JavaScript, and Git. This portfolio is the proof: it works with a keyboard only, on a 320 px phone, and in a light or dark theme.</p><p><a href="projects.html#web-development">See the web development artifacts</a></p></article>
+<article class="card" id="path-security"><h3>Cybersecurity</h3><p>I am learning how DNS lookups, SHA-256 hashing, and phishing red flags work, and I treat privacy as part of the design: no phone number, home address, or ID numbers on this site.</p><p><a href="projects.html#networking-security">See the networking and security artifacts</a></p></article>
+</div>
+</section>
 <section aria-labelledby="binary-h">
 <h2 id="binary-h">My name in binary</h2>
 <a class="route-board binary" href="projects.html#systems-cli"><span>01001110</span> <span>01001000</span> <span>01000101</span> <span>01001100</span> <span class="visually-hidden">my name N H E L written as four 8-bit ASCII codes. Open the data representation artifacts.</span></a>
-<p class="centered">N, H, E, and L as 8-bit ASCII codes, from the lesson on character encodings (weeks 5 and 6). See <a href="about.html#glossary">Key terms</a> for what these words mean.</p>
+<p>N, H, E, and L as 8-bit ASCII codes, from the lesson on character encodings (weeks 5 and 6). See <a href="about.html#glossary">Key terms</a> for what these words mean.</p>
 </section>
 <section aria-labelledby="now-h">
 <h2 id="now-h">Right now</h2>
@@ -97,7 +108,6 @@
 <h2 id="pinned">Pinned work</h2>
 <div class="grid" id="pinned-grid"></div>
 </section>
-<a class="float-pill" href="projects.html"><span class="thumb" aria-hidden="true"></span>Projects</a>
 </main>
 <footer class="site-footer">
 <p>&copy; 2026 Mark Nhel Jade Boque. CCCS 101 final project. <a href="#main-content">Back to top</a></p>
